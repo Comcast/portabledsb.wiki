@@ -1,0 +1,1 @@
+ZigBee Adapter Design Notes
