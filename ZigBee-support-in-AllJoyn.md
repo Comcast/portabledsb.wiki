@@ -7,6 +7,10 @@ ZigBee Adapter Design Notes
 
 # AllJoyn Interface
 ## Clusters
+### Methods
+### Properties
+### Signals
+### Property Changes
 ## Default Values
 ## Ranges
 
